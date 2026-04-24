@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  
+  /* Hide the input section and header controls */
+  main > section:first-of-type,
+  header,
+  footer,
+  button,
+  .pointer-events-none {
+    display: none !important;
+  }
+
+  main {
+    display: block !important;
+  }
+  
+  .bg-white\/5,
+  .bg-black\/20,
+  .bg-indigo-500\/5,
+  .bg-indigo-600\/10,
+  .bg-white\/10 {
+    background: transparent !important;
+    border-color: #e2e8f0 !important;
+  }
+  
+  .text-white,
+  .text-slate-200,
+  .text-slate-300,
+  .text-slate-400 {
+    color: black !important;
+  }
+  
+  .text-indigo-400,
+  .text-indigo-300,
+  .text-indigo-200 {
+    color: #4f46e5 !important;
+  }
+
+  .drop-shadow-\[0_0_30px_rgba\(99\,102\,241\,0\.2\)\] {
+    filter: none !important;
+  }
+}
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  
+  /* Hide the input section and header controls */
+  main > section:first-of-type,
+  header,
+  footer,
+  button,
+  .pointer-events-none {
+    display: none !important;
+  }
+
+  main {
+    display: block !important;
+  }
+  
+  .bg-white\/5,
+  .bg-black\/20,
+  .bg-indigo-500\/5,
+  .bg-indigo-600\/10,
+  .bg-white\/10 {
+    background: transparent !important;
+    border-color: #e2e8f0 !important;
+  }
+  
+  .text-white,
+  .text-slate-200,
+  .text-slate-300,
+  .text-slate-400 {
+    color: black !important;
+  }
+  
+  .text-indigo-400,
+  .text-indigo-300,
+  .text-indigo-200 {
+    color: #4f46e5 !important;
+  }
+
+  .drop-shadow-\[0_0_30px_rgba\(99\,102\,241\,0\.2\)\] {
+    filter: none !important;
+  }
+}

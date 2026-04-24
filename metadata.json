@@ -1,0 +1,6 @@
+{
+  "name": "GrantForge Aerospace",
+  "description": "AI-powered tool for generating 3D engineering designs and bill of materials/cost estimations for flying machines. Intended to create proposals for grant applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
